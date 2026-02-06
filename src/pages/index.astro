@@ -1,11 +1,44 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Layout from "../layouts/Layout.astro";
+import LinkedInIcon from "../components/icons/LinkedIn.astro";
+import GitHubIcon from "../components/icons/GitHub.astro";
+import MailIcon from "../components/icons/Mail.astro"; // <--- 1. AÑADE ESTO
+import SocialPill from "../components/SocialPill.astro";
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Portafolio de eudy7">
+  <main class="flex flex-col items-center px-4 bg-[#0a0a0a] text-white min-h-screen">
+    
+    <section class="flex flex-col items-center justify-center pt-32 pb-20 text-center w-full max-w-[800px]">
+      
+      <div class="flex items-center gap-2 mb-6 bg-green-900/30 border border-green-500/30 px-3 py-1 rounded-full">
+        <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+        <span class="text-xs text-green-400 font-medium">Disponible para trabajar</span>
+      </div>
+
+      <h1 class="text-5xl md:text-6xl font-bold mb-6">Hey, soy eudy7</h1>
+
+      <p class="text-xl text-slate-400 mb-8 leading-relaxed">
+        <span class="text-white font-semibold">Ingeniero en formación y usuario de Fedora Linux.</span>
+        Especializado en crear interfaces modernas con Astro y Tailwind CSS.
+      </p>
+
+      <div class="flex flex-wrap gap-4 justify-center">
+        <SocialPill href="https://www.linkedin.com/in/tu-usuario">
+          <LinkedInIcon class="size-4" />
+          LinkedIn
+        </SocialPill>
+
+        <SocialPill href="https://github.com/tu-usuario">
+          <GitHubIcon class="size-4" /> 
+          GitHub
+        </SocialPill>
+
+        <SocialPill href="mailto:eudydeluna95@gmail.com">
+          <MailIcon class="size-4" /> eudydeluna95@gmail.com
+        </SocialPill>
+      </div>
+    </section>
+
+    </main>
 </Layout>
